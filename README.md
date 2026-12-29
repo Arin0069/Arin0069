@@ -28,5 +28,5 @@ Coming soon! 🚀
 
 Connect with me
 
-- LinkedIn: [](https://www.linkedin.com/in/arin-choudhary-24aba0226?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
+- LinkedIn: [(https://www.linkedin.com/in/arin-choudhary-24aba0226?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
 - GitHub: [https://github.com/Arin0069]
