@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I'm Arin 👋
 
-<!--
-**Arin0069/Arin0069** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Business Analytics Enthusiast
 
-Here are some ideas to get you started:
+I'm a B.Com graduate transitioning into Data Analytics, with professional experience in customer service, sales and business operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Google Data Analytics Professional Certificate
+
+Currently Learning
+
+- Microsoft Excel
+- SQL
+- Power BI
+- Data Cleaning
+- Data Visualization
+- Business Intelligence
+
+My Goals
+
+- Build real-world data analytics projects.
+- Develop strong SQL and Power BI skills.
+- Turn raw datasets into meaningful business insights.
+- Start my professional career as a Data Analyst.
+
+Projects
+
+Coming soon! 🚀
+
+Connect with me
+
+- LinkedIn: [](https://www.linkedin.com/in/arin-choudhary-24aba0226?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
+- GitHub: [https://github.com/Arin0069]
